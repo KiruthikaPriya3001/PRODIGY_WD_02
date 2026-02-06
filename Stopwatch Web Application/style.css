@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle, #0f2027, #203a43, #2c5364);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.glass-card {
+  width: 360px;
+  padding: 25px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 30px rgba(0,255,255,0.3);
+  text-align: center;
+}
+
+h2 {
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.circle-wrap {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  margin: auto;
+}
+
+svg {
+  transform: rotate(-90deg);
+}
+
+.bg-circle {
+  fill: none;
+  stroke: rgba(255,255,255,0.15);
+  stroke-width: 12;
+}
+
+.progress-circle {
+  fill: none;
+  stroke: cyan;
+  stroke-width: 12;
+  stroke-dasharray: 597;
+  stroke-dashoffset: 597;
+  transition: stroke-dashoffset 0.05s linear;
+  filter: drop-shadow(0 0 6px cyan);
+}
+
+.time-display {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-around;
+  margin: 25px 0;
+}
+
+.hex {
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #00ffff, #0066ff);
+  clip-path: polygon(
+    25% 6%, 75% 6%,
+    100% 50%,
+    75% 94%, 25% 94%,
+    0% 50%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.hex:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 15px cyan;
+}
+
+.laps {
+  text-align: left;
+  max-height: 140px;
+  overflow-y: auto;
+}
+
+.laps div {
+  padding: 6px;
+  margin: 5px 0;
+  background: rgba(255,255,255,0.15);
+  border-left: 3px solid cyan;
+  border-radius: 5px;
+}

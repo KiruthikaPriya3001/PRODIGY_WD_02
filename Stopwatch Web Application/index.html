@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neon Shape Stopwatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="glass-card">
+
+  <h2>NEON STOPWATCH</h2>
+
+  <!-- Circular Stopwatch -->
+  <div class="circle-wrap">
+    <svg width="220" height="220">
+      <circle cx="110" cy="110" r="95" class="bg-circle"/>
+      <circle cx="110" cy="110" r="95" class="progress-circle"/>
+    </svg>  
+
+    <div class="time-display">
+      <span id="time">00:00.00</span>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <div class="controls">
+    <div class="hex" onclick="start()">▶</div>
+    <div class="hex" onclick="pause()">⏸</div>
+    <div class="hex" onclick="reset()">⟳</div>
+    <div class="hex" onclick="lap()">⧗</div>
+  </div>
+
+  <!-- Lap Timeline -->
+  <div class="laps">
+    <h4>LAPS</h4>
+    <div id="lapBox"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
